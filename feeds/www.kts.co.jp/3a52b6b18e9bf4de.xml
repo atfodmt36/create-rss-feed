@@ -4,7 +4,7 @@
         <title>川田テクノシステム株式会社（KTS）</title>
         <link>https://www.kts.co.jp/news</link>
         <description>川田テクノシステム株式会社（KTS）の、各種ニュースを発信するページです。</description>
-        <lastBuildDate>Wed, 02 Dec 2026 18:01:02 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 21:59:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>create-rss-feed</generator>
         <language>ja</language>
@@ -13,91 +13,98 @@
             <title><![CDATA[ニュース]]></title>
             <link>https://www.kts.co.jp/news</link>
             <guid>https://www.kts.co.jp/news</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[お知らせ]]></title>
             <link>https://www.kts.co.jp/news/important</link>
             <guid>https://www.kts.co.jp/news/important</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[ユーザ事例・紹介記事]]></title>
             <link>https://www.kts.co.jp/news/cases</link>
             <guid>https://www.kts.co.jp/news/cases</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[プレスリリース]]></title>
             <link>https://www.kts.co.jp/news/press</link>
             <guid>https://www.kts.co.jp/news/press</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[製品・サービス]]></title>
             <link>https://www.kts.co.jp/news/service</link>
             <guid>https://www.kts.co.jp/news/service</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[お役立ち情報]]></title>
             <link>https://www.kts.co.jp/news/useful</link>
             <guid>https://www.kts.co.jp/news/useful</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#NEWリリース]]></title>
             <link>https://www.kts.co.jp/news/release</link>
             <guid>https://www.kts.co.jp/news/release</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#バージョンアップ]]></title>
             <link>https://www.kts.co.jp/news/verup</link>
             <guid>https://www.kts.co.jp/news/verup</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#KTSClips/Youtube]]></title>
             <link>https://www.kts.co.jp/news/movie</link>
             <guid>https://www.kts.co.jp/news/movie</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#メンテナンス]]></title>
             <link>https://www.kts.co.jp/news/maintenance</link>
             <guid>https://www.kts.co.jp/news/maintenance</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#特許取得・認証]]></title>
             <link>https://www.kts.co.jp/news/patent</link>
             <guid>https://www.kts.co.jp/news/patent</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#業務提携・協賛]]></title>
             <link>https://www.kts.co.jp/news/partnership</link>
             <guid>https://www.kts.co.jp/news/partnership</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#SDGs]]></title>
             <link>https://www.kts.co.jp/news/sdgs</link>
             <guid>https://www.kts.co.jp/news/sdgs</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#イベント]]></title>
             <link>https://www.kts.co.jp/news/event</link>
             <guid>https://www.kts.co.jp/news/event</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[#メディア]]></title>
             <link>https://www.kts.co.jp/news/media</link>
             <guid>https://www.kts.co.jp/news/media</guid>
-            <pubDate>Wed, 02 Dec 2026 18:01:02 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 21:59:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[製品・サービス 2026.12.03 basepage 緊急メンテナンスのお知らせ #メンテナンス]]></title>
+            <link>https://www.kts.co.jp/news/bp_systemmaintenance</link>
+            <guid>https://www.kts.co.jp/news/bp_systemmaintenance</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[basepage 緊急メンテナンスのお知らせ]]></description>
         </item>
         <item>
             <title><![CDATA[ユーザ事例・紹介記事 2026.12.02 自分で作った道路を「走れる」！高専の授業で3次元設計を体験]]></title>
@@ -161,13 +168,6 @@
             <guid>https://www.kts.co.jp/news/v-nasclair_itguide_202611</guid>
             <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[V-nasClairが建設ITガイドの「建設CADおすすめ13...]]></description>
-        </item>
-        <item>
-            <title><![CDATA[製品・サービス 2026.11.19 basepage マニュアルサイト緊急メンテナンスのお知らせ #メンテナンス]]></title>
-            <link>https://www.kts.co.jp/news/bp_systemmaintenance</link>
-            <guid>https://www.kts.co.jp/news/bp_systemmaintenance</guid>
-            <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[basepage マニュアルサイト緊急メンテナンスのお知らせ]]></description>
         </item>
         <item>
             <title><![CDATA[お知らせ 2026.11.16 【解消済】KTSサポートセンターのメール送受信障害について]]></title>
